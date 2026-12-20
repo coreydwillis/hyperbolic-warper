@@ -1,0 +1,55 @@
+title: "Hyperbolic Warper"
+description: "A free Windows 11 app that fixes out-of-sync subtitles by shifting .srt files forward or backward, one at a time or in a batch."
+url: "https://coreydwillis.github.io"
+baseurl: "/hyperbolic-warper"
+repo_url: "https://github.com/coreydwillis/hyperbolic-warper"
+releases_url: "https://github.com/coreydwillis/hyperbolic-warper/releases/latest"
+icon: "/assets/icon.png"
+social_image: "/docs/images/warper.png"
+footer: "Hyperbolic Warper is public domain (The Unlicense)"
+
+# Sidebar links, in order.
+nav:
+  - heading: "Hyperbolic Warper"
+    links:
+      - name: "Home"
+        url: "/"
+      - name: "README"
+        url: "/README.html"
+  - heading: "More Projects"
+    links:
+      - name: "Nebula"
+        url: "https://coreydwillis.github.io/nebula-gog/"
+      - name: "Linux &amp; Bazzite Configs"
+        url: "https://coreydwillis.github.io/my-linux-configs/"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+plugins:
+  - jekyll-relative-links
+  - jekyll-titles-from-headings
+
+relative_links:
+  enabled: true
+  collections: true
+
+titles_from_headings:
+  enabled: true
+  strip_title: false
+  collections: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+# Links to these go to the file on GitHub instead.
+exclude:
+  - src/
+  - tests/
+  - HyperbolicWarper.sln
+  - .github/
