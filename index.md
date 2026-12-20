@@ -38,4 +38,4 @@ description: "A free Windows 11 app that fixes out-of-sync subtitles by shifting
 
 ## Install
 
-Download the latest release, then run the `.exe`. To build it yourself, see the [README](README.md#building-from-source).
+Download the latest release, then run the `.exe`. To build it yourself, see [Building from Source](https://github.com/coreydwillis/hyperbolic-warper#building-from-source).

@@ -14,8 +14,8 @@ nav:
     links:
       - name: "Home"
         url: "/"
-      - name: "README"
-        url: "/README.html"
+      - name: "Build from Source"
+        url: "https://github.com/coreydwillis/hyperbolic-warper#building-from-source"
   - heading: "More Projects"
     links:
       - name: "Nebula"
