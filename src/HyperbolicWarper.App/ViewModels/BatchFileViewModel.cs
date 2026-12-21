@@ -21,6 +21,8 @@ public partial class BatchFileViewModel : ObservableObject
     public string FileName => System.IO.Path.GetFileName(Path);
 
     [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(StatusGlyph))]
+    [NotifyPropertyChangedFor(nameof(SummaryText))]
     private BatchFileStatus _status = BatchFileStatus.Queued;
 
     [ObservableProperty]
@@ -94,12 +96,12 @@ public partial class BatchFileViewModel : ObservableObject
     // Segoe Fluent Icons glyphs: More(pending), Sync, CheckMark, Warning, Cancel.
     public string StatusGlyph => Status switch
     {
-        BatchFileStatus.Queued => "",
-        BatchFileStatus.Processing => "",
-        BatchFileStatus.Done => "",
-        BatchFileStatus.Warning => "",
-        BatchFileStatus.Error => "",
-        _ => "",
+        BatchFileStatus.Queued => "\uE712",
+        BatchFileStatus.Processing => "\uE895",
+        BatchFileStatus.Done => "\uE73E",
+        BatchFileStatus.Warning => "\uE7BA",
+        BatchFileStatus.Error => "\uE711",
+        _ => "\uE712",
     };
 
     public string SummaryText
