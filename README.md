@@ -16,7 +16,7 @@ Built with AI assistance (Claude Code).
 
 ## Installation
 
-Download the latest release from the [Releases page](../../releases) and run the `.exe`.
+Download the latest release from the [Releases page](https://github.com/coreydwillis/hyperbolic-warper/releases) and run the `.exe`.
 
 ## Building from source
 
